@@ -1,1 +1,1 @@
-Si nos damos
+![](https://github.com/Edwin-1012/Proyecto-Cafe-Huerta-el-Mamey/blob/main/wiki_imagenes/Diagrama%20Secuencial..png)
