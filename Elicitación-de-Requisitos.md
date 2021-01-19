@@ -4,7 +4,7 @@ En este apartado se describe el propósito general del sistema en el orden que s
 ![](https://github.com/Edwin-1012/Proyecto-Cafe-Huerta-el-Mamey/blob/main/wiki_imagenes/Proceso%20general%20del%20negocio.png)
 
 # Requisitos funcionales
-Aquí se muestran los requisitos funcionales con los que cuenta el sistema, estos se ordenaron en secuencia, es decir, como se va a ir ejecutando estos pasos.
+Aquí se muestran los requisitos funcionales con los que cuenta el sistema, estos se ordenarón en secuencia, es decir, como se va a ir ejecutando estos pasos.
 
 ![](https://github.com/Edwin-1012/Proyecto-Cafe-Huerta-el-Mamey/blob/main/wiki_imagenes/Requisitos%20funcionales..png)
 
