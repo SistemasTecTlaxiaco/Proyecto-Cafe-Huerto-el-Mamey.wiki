@@ -1,4 +1,5 @@
 https://drive.google.com/file/d/1frlAVnqXWyjlnA7r1gTtteYSmaANAC0G/view?usp=sharing
+
 El modelado de procesos de negocio es una representación gráfica del proceso y todos sus pasos. Es parte de una metodología denominada Business Process Management – Gestión de Procesos de Negocio – y es esencial para el crecimiento de una empresa.
 
 Ejemplos de modelado de procesos de negocio
