@@ -4,5 +4,4 @@ Iniciamos este proyecto en una afán de continuar con el mismo que llevamos  tra
 
 > ![](https://github.com/Edwin-1012/Proyecto-Cafe-Huerta-el-Mamey/blob/main/wiki_imagenes/Enterprise.png)
 
-# Objetivo del Proyecto:
-El objetivo del este proyecto es hacer más fuerte el sector cafetalero de esta región haciendo una única línea de producción para los diferentes productores, desplazando un poco a las grandes industrias que dominan el mercado nacional y de esta manera fortalecer el mercado local y poco a poco ir expandiendo esta idea a diferentes ciudades de la región y del estado.
+
