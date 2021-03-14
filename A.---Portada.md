@@ -1,1 +1,1 @@
-![Portada](https://github.com/Edwin-1012/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Portada.png)
+> ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Nueva%20Portada.png)
