@@ -12,3 +12,14 @@ Aquí agregamos los detalles del test case como son descripción, el tiempo que 
 #### Implementación de los Test Cases
 En este caso agregamos los Test Cases nosotros agregamos 7 casos.
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/b2fd4a763cee47142c44b6db842f6063fd9bae59/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20150446.png)
+### Creación de una nueva categoría 
+Aquí agregamos una nueva categoría en el cual agregaremos nuestros casos de uso. 
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/b2fd4a763cee47142c44b6db842f6063fd9bae59/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20151713.png)
+
+### Definición de los casos de uso.
+Aquí definimos los casos de uso, en este caso definimos si las pruebas fueron satisfactoria o fallidas  o se vuelven a ejecutar,
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/b2fd4a763cee47142c44b6db842f6063fd9bae59/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20152234.png)
+### Pruebas de Sistema
+Aquí podemos observar el software nos brinda una grafica de los casos y como fue el funcionamiento de casos de prueba. 
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/b2fd4a763cee47142c44b6db842f6063fd9bae59/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20152201.png)
