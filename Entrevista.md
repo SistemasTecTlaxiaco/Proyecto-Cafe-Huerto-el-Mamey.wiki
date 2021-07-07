@@ -154,7 +154,12 @@ Se lleva la iniciativa hacia los clientes.
 No, por el momento no, nosotros tratamos de invertir y generar recursos para seguir 
 adelante.
 
-Requisitos funcionales
+### La entrevista con el cliente la hicimos mediante videollamada la cual dejaremos a continuación:
+[Video de la entrevista](https://youtu.be/JBr71N0JlQs)
+
+
+
+### **Requisitos funcionales**
 De los mencionado durante la entrevista se menciona una parte donde el menciono que 
 se quería que se ingresaran los datos, y parte de que se registraran como lo harían en 
 otros lados, además donde en parte nosotros como equipo de desarrollo pensamos en las 
