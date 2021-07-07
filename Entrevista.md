@@ -170,17 +170,29 @@ busquen y el respeto mutuo.
 
 **Obtener una lista de Requisitos Funcionales**
 1. Registro de usuario 
+
 2. Obtención de datos del usuario 
+
 3. El sistema envía correo de autenticación 
+
 4. Verificación de la autenticación 
+
 5. Inicio de sesión
+
 6. El sistema envía un correo especificando que la verificación ha sido completada 
+
 7. El sistema permitirá almacenar sus compras en el carrito una vez hacho el registro 
+
 8. Podrá eliminar compras del carrito 
+
 9. No permitirá realizar el pago sin datos incompletos
+
 10.El usuario realiza el pago en caso de ser transferencia 
+
 11.Se le notificará al comprador que se ha realizado una compra a su nombre 
+
 12.Se aprobará el pedido por medio de la notificación 
+
 13.El sistema permitirá cancelar la compra
 
 **Diseñar el Objetivo del Sistema y Objetivo del Proyecto o Objetivo del Sistema**
@@ -217,7 +229,7 @@ entorno en el que se va a desenvolver.
 
 Diferencia entre requisitos funcionales y no funcionales | 2020. (2020, 20 febrero). Recuperado 25 
 de noviembre de 2020, de https://es.bccrwp.org/compare/difference-between-functionaland-non-functional-requirements/
-Guillen, G. (2017, 4 septiembre). Ingenieria requerimientos. Recuperado 25 de noviembre de 
+Guillen, G. (2017, 4 septiembre). Ingeniería requerimientos. Recuperado 25 de noviembre de 
 2020, de https://es.slideshare.net/gguillen/ingenieria-requerimientos79425896#:%7E:text=Principales%20conclusiones%20%E2%80%A2%20La%20Ingenier
 %C3%ADa,del%20cliente%2C%20minimizando%20los%20problemas
 
