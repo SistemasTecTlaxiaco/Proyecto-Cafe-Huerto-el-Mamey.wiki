@@ -8,7 +8,7 @@ _img 1: Login_
 
 ## Codigo correspondiente a la vista del login
 ![codigo login](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/6d46ad8f011f4e9fd898665a2e594770986dadcf/wiki_imagenes/Login%20vista.png)
-
+_vista login_
 
 # Vista del registro en el sistema
 ![Vista de registro1](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/6d46ad8f011f4e9fd898665a2e594770986dadcf/wiki_imagenes/Registro1.png)
