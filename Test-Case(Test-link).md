@@ -1,4 +1,5 @@
 #  Test Case (Test Link)
+
 ## Objetivo
 Ejecutar un plan de pruebas para nuestro software y comprender las relaciones que existen entre cada uno de los elementos que lo componen así como también realizar las pruebas pertinentes.
 ## Test Rail
