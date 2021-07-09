@@ -16,5 +16,10 @@ Prueba 1 sprint 2
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/spint%202%20prueba%202.png)
 Prueba 2 sprint 2
 
+## PRUEBAS EN EL TEST RAIL
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20120851.png)
+en esta parte es continuar con las pruebas para ello vamos a crear un Sprint dos en cual lo que vamos a hacer es llenar los campos segun estos correspondan, también vamos a colocar una prioridad la cual se espera que el sistema se lleve de manera correcta. 
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20120056.png)
+Pruebas del sprint 2
 
 
