@@ -24,3 +24,10 @@ Aquí definimos los casos de uso, en este caso definimos si las pruebas fueron s
 ### Pruebas de Sistema
 Aquí podemos observar el software nos brinda una grafica de los casos y como fue el funcionamiento de casos de prueba. 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/b2fd4a763cee47142c44b6db842f6063fd9bae59/wiki_imagenes/Captura%20de%20pantalla%202021-07-05%20152201.png)
+
+### Test Case - Sprint 2
+
+Haciendo uso del estándar MoProSoft realizar el plan de pruebas que se piden para garantizar la correcta funcion de nuestro sistema.
+
+En la siguiente tabla se muestra la se muestran el plan de pruebas que hemos de seguir para realizar el test.
+
