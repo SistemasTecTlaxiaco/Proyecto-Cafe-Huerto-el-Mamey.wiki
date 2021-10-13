@@ -45,7 +45,7 @@ Ahora en los resultados observamos que cumple con lo esperado.
 Procedemos a ejecutar la siguiente prueba, esta prueba consiste en que el usuario intente ingresar al sistema sin estar registrado, posteriormente hacer el registro del usuario y acceder al sistema, y finalmente comprobar que los datos se guarden en la base de datos.
 ![Usuario](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/972329d23aee8c1d9668cf1cba0299e917c2c90d/wiki_imagenes/Casos%20de%20prueba/HM002.png)
 
-Procedemos a hacer la pruen¿ba en TestRail en la que colocamos los pre-requisitos, los pasos y las condiciones. 
+Procedemos a hacer la prueba en TestRail en la que colocamos los pre-requisitos, los pasos y las condiciones. 
 ![Usuario no registrado](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/972329d23aee8c1d9668cf1cba0299e917c2c90d/wiki_imagenes/Casos%20de%20prueba/Usuario%20no%20registrado.png)
 
 Finalmente en el test comprebamos que el proceso cumple con las condiciones establecidas.
