@@ -39,11 +39,15 @@ Se agrega la vista carrito para mejorar la interacción con el cliente.
 
 ##  Código Buscar
 
+### Vista Buscar
+
 Aquí se agrega la vista Buscar, esto antes nuestra pagina no lo ofrecía, ahora con esta vista el cliente ya podrá busca artículos dentro de la pagina web.
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/C%C3%B3digo%20Buscar.png)
 
 ## Código Contacto
+
+### Vista Contacto
 
 Se agrega la vista contacto así nuestros clientes podrá tener una mayor interacción con nosotros por que se podrá poder en contactos con nosotros mediante redes sociales.
 
@@ -52,11 +56,15 @@ Se agrega la vista contacto así nuestros clientes podrá tener una mayor intera
 
 ## Código Login
 
+### Vista Login
+
 Se agrega una de las partes mas importantes de nuestro código , el Login sin este no podríamos acceder a nuestros panel de control de la pagina web.
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/C%C3%B3digo%20Login.png)
 
 ## Código Registro
+
+### Vista Registro
 
 Se agrego también la vista registro esto es para que nuestros clientes se puedan registrar y también nosotros tengamos un control mas extensos  y personalizado sobre ellos.
 
