@@ -29,12 +29,42 @@ Si el usuario tiene un comentario o alguna queja este puede hacerlo llegar por m
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/e4b79dd8f36b7111521e56c31ec75159747b0b43/wiki_imagenes/Historias%20de%20usuario/Contacto.png)
 ***Contacto***
 
-**# Código**
+# Código
 
-**### Vista Carrito**
+### Vista Carrito
 
 Se agrega la vista carrito para mejorar la interacción con el cliente.
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/Captura%20de%20pantalla%202021-10-17%20233014.png)
+
+# Código Buscar
+
+Aquí se agrega la vista Buscar, esto antes nuestra pagina no lo ofrecía, ahora con esta vista el cliente ya podrá busca artículos dentro de la pagina web.
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/C%C3%B3digo%20Buscar.png)
+
+# Código Contacto
+
+Se agrega la vista contacto así nuestros clientes podrá tener una mayor interacción con nosotros por que se podrá poder en contactos con nosotros mediante redes sociales.
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/C%C3%B3digo%20Contacto.png)
+
+
+# Código Login
+
+Se agrega una de las partes mas importantes de nuestro código , el Login sin este no podríamos acceder a nuestros panel de control de la pagina web.
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/commit/652250737e2b3fc56a82dfad2b7019d83097912b)
+
+# Código Registro
+
+Se agrego también la vista registro esto es para que nuestros clientes se puedan registrar y también nosotros tengamos un control mas extensos  y personalizado sobre ellos.
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/C%C3%B3digo%20Registro.png)
+
+
+
+
+
 
 
