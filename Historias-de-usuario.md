@@ -30,6 +30,7 @@ Si el usuario tiene un comentario o alguna queja este puede hacerlo llegar por m
 ***Contacto***
 
 **# Código**
+
 **### Vista Carrito**
 
 Se agrega la vista carrito para mejorar la interacción con el cliente.
