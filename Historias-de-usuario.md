@@ -28,3 +28,8 @@ Si el usuario tiene un comentario o alguna queja este puede hacerlo llegar por m
 
 ![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/e4b79dd8f36b7111521e56c31ec75159747b0b43/wiki_imagenes/Historias%20de%20usuario/Contacto.png)
 ***Contacto***
+# Código
+## Código
+### Código
+Se agrega la vista carrito para mejorar la interacción con el cliente.
+![](wiki_imagenes/Historias de usuario/Captura de pantalla 2021-10-17 233014.png)
