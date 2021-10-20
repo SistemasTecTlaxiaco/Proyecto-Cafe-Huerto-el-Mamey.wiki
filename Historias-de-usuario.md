@@ -32,4 +32,5 @@ Si el usuario tiene un comentario o alguna queja este puede hacerlo llegar por m
 ## Código
 ### Código
 Se agrega la vista carrito para mejorar la interacción con el cliente.
-![](wiki_imagenes/Historias de usuario/Captura de pantalla 2021-10-17 233014.png)
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/main/wiki_imagenes/Historias%20de%20usuario/Captura%20de%20pantalla%202021-10-17%20233014.png)
