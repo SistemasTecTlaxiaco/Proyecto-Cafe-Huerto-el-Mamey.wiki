@@ -1,7 +1,7 @@
 # Bienvenidos a Proyecto-Café-Huerto-el-Mamey wiki!
 
 
-* Link: https://cafehuertoapp.herokuapp.com/
+* Link: https://cafehm.herokuapp.com/
 * Usuario: camilo@gmail.com
 * Contraseña: camilo
 
