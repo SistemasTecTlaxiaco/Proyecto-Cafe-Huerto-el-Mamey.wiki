@@ -2,6 +2,6 @@
 
 
 * Link para app: https://cafehuertoapp.herokuapp.com/
-* Usuario: camilo@gmail.com
-* Contraseña: camilo
+* Usuario: bttagaredwinpru@gmail.com
+* Contraseña: Hola
 
