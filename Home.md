@@ -1,6 +1,6 @@
 # Bienvenidos a Proyecto-Café-Huerto-el-Mamey wiki!
 
-![Café Huerto](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/Desarrollo/wiki_imagenes/Huerto_principal.png)
+![Huerto Pag principal](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/Desarrollo/wiki_imagenes/Huerto_principal_.png)
 
 * Link para app: https://cafehuertoapp.herokuapp.com/
 * Usuario: bttagaredwinpru@gmail.com
