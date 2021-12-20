@@ -20,7 +20,7 @@ Por mantenimiento adaptativo o perfectivo, en este contrato se entiende el así 
 ***
 
 
-La duración del contrato será desde el día_____ de ________ de 20__ hasta el día ___ de _________ de 20__ La empresa adjudicataria estará obligada a prestar el servicio en los días hábiles señalados por el calendario escolar vigente.
+La duración del contrato será desde el día 17 de Diciembre de 2021 hasta el día 20 de Diciembre de 2022 La empresa adjudicataria estará obligada a prestar el servicio en los días hábiles señalados por el calendario escolar vigente.
 
 2.- OBJETO.
 ***
@@ -88,3 +88,16 @@ construido.
 Personal: cada parte asume, a título exclusivo el carácter de patrono o empresario de su personal empleado para la ejecución del presente contrato.
 Interlocutores válidos: para llevar a cabo las comunicaciones necesarias durante la 
 ejecución del contrato se nombran como interlocutores válidos
+
+![](https://github.com/SistemasTecTlaxiaco/Proyecto-Cafe-Huerto-el-Mamey/blob/Desarrollo/wiki_imagenes/Firma.png)
+
+Efecto: El presente contrato surtirá efecto a partir de la fecha de su firma.
+Cesión del contrato: Las partes no pueden ceder, transferir ni delegar el presente contrato 
+o alguna de sus obligaciones, ni subrogar a terceros en cualquier forma válida en 
+derecho, ni gravar o hipotecar alguno de los derechos contemplados en el contrato, sin la previa conformidad escrita de la otra parte.
+Contrato completo: El presente contrato, incluidos los anexos que irán generando los documentos de requisitos con las firmas de aceptación de las partes, constituyen el total del contrato entre las partes sobre el objeto del mismo, y sustituye, deroga y deja sin efecto cualquier otro acuerdo referido al mismo objeto a que hubieren llegado las partes con anterioridad a la fecha de la firma. 
+
+Nulidad o anulabilidad: La declaración de cualquiera de estas estipulaciones como nula, inválida o ineficaz no afectará a la validez o eficacia de las restantes, que continuarán vinculando a las partes. La renuncia de una parte a exigir en un momento determinado el cumplimiento de uno de los pactos acordados no implican una renuncia con carácter general ni puede crear un derecho adquirido para la otra parte. 
+
+Exención de responsabilidad: ninguna de las partes será responsable por incumplimiento o retraso de sus obligaciones si la falta de ejecución o retraso fuera 
+consecuencia de caso fortuito o fuerza mayor.
