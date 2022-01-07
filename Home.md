@@ -4,6 +4,6 @@
 
 # LINK DEL PROYECTO:
 * Link para app: https://cafehuertoapp.herokuapp.com/
-* Usuario: bttagaredwinpru@gmail.com
+* Usuario: bttagaredwinprue@gmail.com
 * Contraseña: Hola
 
